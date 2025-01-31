@@ -7,7 +7,7 @@ Link to Codebase: https://github.com/emberlzhang/task_rose-garden_two-step
 Link to Task: https://rose-garden-two-step.vercel.app/
 
 Getting Started
-To get started with the task_rose-garden_two-step project, you need to copy (“clone”) the repository from GitHub to your local machine. 
+To get started with the task_rose-garden_two-step project, you need to clone the repository from GitHub to your local machine. 
 Open your terminal and run the following command to clone the repository:
 git clone https://github.com/emberlzhang/task_rose-garden_two-step.git
 
